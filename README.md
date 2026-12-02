@@ -17,11 +17,10 @@ I'm finishing a B.S. in Cybersecurity and Information Assurance at WGU (expected
 
 ## What I work with
 - Windows Server and Active Directory, Microsoft 365 admin
-- Linux command line
+- Linux command line (Ubuntu Server, Kali)
 - Python and PowerShell
 - Wireshark, Nmap, Splunk
 - Suricata and Zeek for network monitoring
-- Ubuntu Server 26.10
 
 ## Home lab
 I built a virtualized lab on a Ryzen 9 5900X with 64GB RAM, running Kali Linux, Metasploitable 2 and an Ubuntu Server sensor with Suricata and Zeek behind a managed switch. Most of the projects above came out of it.
