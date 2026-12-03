@@ -11,7 +11,7 @@ I'm finishing a B.S. in Cybersecurity and Information Assurance at WGU (expected
 - [helpdesk-powershell-scripts](https://github.com/ricardo-campos1/helpdesk-powershell-scripts): PowerShell scripts for PC info, network troubleshooting, AD user onboarding and password resets
 
 ## In progress
-- SSH honeypot: logs what brute-force tools try against a fake SSH server
+- [ssh-honeypot](https://github.com/ricardo-campos1/ssh-honeypot): logs what brute-force tools try against a fake SSH server
 - TOTP generator: 2FA code generator built from the RFCs and tested against their test vectors
 - Wireshark traffic analysis: lab captures of scans and cleartext protocols, with a script that summarizes them
 
